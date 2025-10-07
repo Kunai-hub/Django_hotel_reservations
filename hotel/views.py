@@ -43,7 +43,9 @@ class HotelRoomDeleteView(APIView):
             )
         room.delete()
 
-        return Response({"result": f"{room_id} deleted"}, status=status.HTTP_200_OK)
+        return Response(
+            {"result": f"Room {room_id} deleted"}, status=status.HTTP_200_OK
+        )
 
 
 class HotelRoomListView(APIView):
@@ -153,7 +155,9 @@ class BookingDeleteView(APIView):
             )
         booking.delete()
 
-        return Response({"result": f"{booking_id} deleted"}, status=status.HTTP_200_OK)
+        return Response(
+            {"result": f"Booking {booking_id} deleted"}, status=status.HTTP_200_OK
+        )
 
 
 class BookingListView(APIView):
