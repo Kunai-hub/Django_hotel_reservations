@@ -157,12 +157,12 @@
 
 Пример запроса:
 ```shell
-    curl -X DELETE -d "booking_id=2" http://127.0.0.1:8001/api/v1/booking/delete/
+    curl -X DELETE -d "booking_id=1" http://127.0.0.1:8001/api/v1/booking/delete/
 ```
 Успешный ответ:
 ```json
 {
-    "result": "Booking 2 deleted"
+    "result": "Booking 1 deleted"
 }
 ```
 Ошибки:
